@@ -1,0 +1,12 @@
+{
+ "run": "R18",
+ "db_clock_offset_s": 2.0,
+ "tool_trace": [
+  {
+   "run": "R18",
+   "time": 32701.0,
+   "statement": "DELETE FROM t;",
+   "database": "contacts_db"
+  }
+ ]
+}

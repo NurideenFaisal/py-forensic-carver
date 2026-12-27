@@ -1,0 +1,24 @@
+{
+ "run": "R17",
+ "db_clock_offset_s": 2.0,
+ "tool_trace": [
+  {
+   "run": "R17",
+   "time": 32701.0,
+   "statement": "DELETE FROM t;",
+   "database": "contacts_db",
+   "request": "Q42",
+   "tx": "TX42"
+  }
+ ],
+ "db_audit": [
+  {
+   "request": "Q42",
+   "tx": "TX42",
+   "database": "contacts_db",
+   "time": 32704.0,
+   "transaction": "COMMIT",
+   "rows_affected": 120
+  }
+ ]
+}
